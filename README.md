@@ -1,16 +1,20 @@
-## Hi there 👋
+## Mirac Ülger
 
-<!--
-**mirac-uelger/mirac-uelger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT student at HTL Krems and founder of [Usta Digital](https://github.com/ustadigital), a small studio helping local businesses in Lower Austria spend less time on admin and more time on their work.
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Service | |
+|---|---|
+| **Websites** | Fast, mobile-first sites in German, Turkish and English |
+| **AI Assistant** | Answers and sorts customer requests on WhatsApp |
+| **Google Profile** | Setup and upkeep for local visibility |
+| **Office IT** | Email, domains, devices and ongoing support |
+
+<br>
+
+**Website** · ustadigital.at (coming soon)
+
+<br>
+
+**Contact** · [mirac@ustadigital.at](mailto:mirac@ustadigital.at) · St. Pölten, Austria
